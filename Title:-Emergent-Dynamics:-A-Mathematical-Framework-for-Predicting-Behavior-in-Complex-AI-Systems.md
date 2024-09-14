@@ -1,0 +1,1 @@
+[Title: Emergent Dynamics: A Mathematical Framework for Predicting Behavior in Complex AI Systems](https://docs.google.com/document/d/1Hl4ogyJzn4gUoZqF3ifhkfPdb0FCHtN3O7YgFPeP7JA/edit?usp=sharing)
